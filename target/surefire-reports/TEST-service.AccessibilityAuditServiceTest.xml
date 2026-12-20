@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="service.AccessibilityAuditServiceTest" time="0.173" tests="38" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/praneethhar.b/Desktop/a11y-rule-validator/target/test-classes:/Users/praneethhar.b/Desktop/a11y-rule-validator/target/classes:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.10/jackson-databind-2.21.10.jar:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.10/jackson-core-2.21.10.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/praneethhar.b/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/praneethhar.b/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-23.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/praneethhar.b/Desktop/a11y-rule-validator/target/surefire/surefirebooter-20261220175118216_3.jar /Users/praneethhar.b/Desktop/a11y-rule-validator/target/surefire 2026-12-20T17-51-18_178-jvmRun1 surefire-20261220175118216_1tmp surefire_0-20261220175118216_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/praneethhar.b/Desktop/a11y-rule-validator/target/test-classes:/Users/praneethhar.b/Desktop/a11y-rule-validator/target/classes:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.10/jackson-databind-2.21.10.jar:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/Users/praneethhar.b/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.10/jackson-core-2.21.10.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/praneethhar.b/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/praneethhar.b/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/praneethhar.b/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/praneethhar.b"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-23.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/praneethhar.b/Desktop/a11y-rule-validator"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/praneethhar.b/Desktop/a11y-rule-validator/target/surefire/surefirebooter-20261220175118216_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="23.0.2+7-58"/>
+    <property name="user.name" value="praneethhar.b"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.8.3"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/praneethhar.b/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/cn/pmmy67ks6bd_xjggwsylcxq40000gn/T/"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="/Users/praneethhar.b/Desktop/a11y-rule-validator"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/praneethhar.b/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="23.0.2+7-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="vegaInteractiveControlWithFocusableFalseFails" classname="service.AccessibilityAuditServiceTest" time="0.017"/>
+  <testcase name="smallElementTouchTargetViolation" classname="service.AccessibilityAuditServiceTest" time="0.004"/>
+  <testcase name="validNestedVegaJsonSnapshotAuditsCleanly" classname="service.AccessibilityAuditServiceTest" time="0.076"/>
+  <testcase name="qualityGatePolicyBlocksBuildWhenWarningsExceedThreshold" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="duplicateIdsOnSameScreenTriggersCriticalViolation" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="deeplyNestedInteractiveGrandchildInsideClickableCardFails" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="jsonSnapshotWithUnknownDebugFieldsParsesSuccessfully" classname="service.AccessibilityAuditServiceTest" time="0.004"/>
+  <testcase name="interactiveButtonWithMissingLabelHasViolation" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="SeverityCheck" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="sarifFormatterProducesValidSarif210Json" classname="service.AccessibilityAuditServiceTest" time="0.007"/>
+  <testcase name="reportAggregatesViolationCountsByRuleAndSeverity" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="brokenRuleThrowsRuleExecutionExceptionInStrictMode" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="reactNativeHintDuplicatingLabelTriggersWarning" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="validJsonFileParsesAndAuditsCleanly(Path)" classname="service.AccessibilityAuditServiceTest" time="0.018"/>
+  <testcase name="resilientAuditIsolatesBrokenRuleAndStillRunsHealthyRules" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="blankNodeIdThrowsIllegalArgumentException" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="PlatformTouchTargetRuleTest" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="decorativeWithNoLabelHasNoViolations" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="iosAdapterNormalizesTreeAndPassesValidScreen" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="vegaFocusTrapWithoutEscapeActionFails" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[1]" classname="service.AccessibilityAuditServiceTest" time="0.004"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[2]" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[3]" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[4]" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[5]" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="platformTouchTargetThresholdsParameterized(Platform, int, int, boolean)[6]" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="malformedJsonThrowsTreeParseException" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="reactNativeSwitchRequiresAccessibilityState" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="AndroidNodeAdapterCheck" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="missingJsonFileThrowsTreeParseException(Path)" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="validButtonHasNoViolations" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="treeTest" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="consoleFormatterRendersPassedAndFailedSummaries" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="sameIdAcrossTwoSeparateScreenAuditsDoesNotLeakState" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="reactNativeInteractiveElementWithAccessibleFalseFails" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+  <testcase name="vegaInteractiveControlMissingFocusRingWarns" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="nestedInteractiveButtonInsideClickableCardFails" classname="service.AccessibilityAuditServiceTest" time="0.0"/>
+  <testcase name="negativeQualityGateThresholdThrowsIllegalArgumentException" classname="service.AccessibilityAuditServiceTest" time="0.001"/>
+</testsuite>
